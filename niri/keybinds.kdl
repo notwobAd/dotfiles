@@ -103,8 +103,8 @@ binds {
     Mod+Ctrl+WheelScrollUp cooldown-ms=50 { set-window-height "-10%"; }
     Mod+Ctrl+WheelScrollDown cooldown-ms=50 { set-window-height "+10%"; }
 
-    XF86AudioRaiseVolume cooldown-ms=150 allow-when-locked=true { spawn "pactl" "set-sink-volume" "@DEFAULT_SINK@" "+2%"; }
-    XF86AudioLowerVolume cooldown-ms=150 allow-when-locked=true { spawn "pactl" "set-sink-volume" "@DEFAULT_SINK@" "-2%"; }
+    XF86AudioRaiseVolume cooldown-ms=50 allow-when-locked=true { spawn "pactl" "set-sink-volume" "@DEFAULT_SINK@" "+2%"; }
+    XF86AudioLowerVolume cooldown-ms=50 allow-when-locked=true { spawn "pactl" "set-sink-volume" "@DEFAULT_SINK@" "-2%"; }
     XF86AudioMute repeat=false allow-when-locked=true { spawn "pactl" "set-sink-mute" "@DEFAULT_SINK@" "toggle"; }
     XF86AudioMicMute repeat=false allow-when-locked=true { spawn "pactl" "set-source-mute" "@DEFAULT_SOURCE@" "toggle"; }
 
